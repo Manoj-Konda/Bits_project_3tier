@@ -10,8 +10,8 @@ terraform {
 
   # Configure these values for a storage account/container created in advance.
   backend "azurerm" {
-    resource_group_name  = "REPLACE_WITH_STATE_RESOURCE_GROUP"
-    storage_account_name = "REPLACE_WITH_STATE_STORAGE_ACCOUNT"
+    resource_group_name  = "bits-project"
+    storage_account_name = "statefilebitsprojects3"
     container_name       = "tfstate"
     key                  = "aks/terraform.tfstate"
   }
