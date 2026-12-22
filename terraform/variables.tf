@@ -86,7 +86,7 @@ variable "create_jump_server" {
 variable "jump_server_vm_size" {
   description = "Azure VM size for the jump server"
   type        = string
-  default     = "Standard_B1s"
+  default     = "Standard_B2pts_v2"
 }
 
 variable "jump_server_admin_username" {
