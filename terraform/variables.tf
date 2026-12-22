@@ -1,6 +1,7 @@
 variable "subscription_id" {
   description = "Azure subscription ID"
   type        = string
+  default     = "9abe0069-bc78-441c-913b-3209a8ba87dd"
 }
 
 variable "location" {
@@ -18,7 +19,7 @@ variable "project_name" {
 variable "resource_group_name" {
   description = "Resource group name"
   type        = string
-  default     = "bits-project"
+  default     = "bits-project-cicd"
 }
 
 variable "vnet_address_space" {
@@ -98,6 +99,7 @@ variable "jump_server_ssh_public_key" {
   description = "SSH public key contents for the jump server"
   type        = string
   sensitive   = true
+  default     = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCy0tfe3TYOG06gOH1aGizwckaEpCQfop9wmCGuyODg/7IlhAsYvvZ9n+Oq2IzDl+ZfNjmy6NYMMAwz5dAwwE9WM+ZY0q6HIEDRUpe2wQ/EWnoKBPr9MRcfV0O3ecz1V4FxSVkl1st2pVwZxwcbEtjclChNbYTbp6bev8JLJmiOkDSwdrVOaRmrHrk6VvelQqb7dKNQh8+c8fFtdkvCIX2vwYA5YPsF8kf/qkLcx1hoFdVM/n8ZHtfiYd9YqJy16AsjPRJhHUJ+/sfVRI/GIyBo6aaWVLGAHY6wRaXiRrcgDcUmf6iL97O9pmd4yVgOc2XjlN27+OKILmEsDVBzG3CEJ7m+kpcfoCaTskZRl+hZI1a9s5QKajMiCUFLYjAUIKv0oQIaGwWqXyc5jP7ltMtKk4yrxyOCW+DZP+tG0Phzf+O8Q6+CQzwkVvFvxryReyF0tVeUJeXAuiinBqAAEj9lP0VW5u7SjFW8ulUML5sEb0waaIzsfTo4aZhP+R+KPFDPLieHlKe8yuLMEPXEfzVcyRwSEZmTI4UAfwYAhLgsUJ7KWpUhwKHaDzsIV5QxHWfIz/04BcjbdEnhm4H63K3PSTwF83Y98K62Ja+z/gZi/JN1Iait9bSZxxYdHaloOB6DXoyc+waj8moCz9O4EozJ5iDjpk7EcstOnACaXKPlgw== azureuser@Bits-Project-VM"
 }
 
 variable "jump_server_allowed_ssh_cidrs" {
