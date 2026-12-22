@@ -18,7 +18,7 @@ variable "project_name" {
 variable "resource_group_name" {
   description = "Resource group name"
   type        = string
-  default     = "shopverse-rg"
+  default     = "bits-project"
 }
 
 variable "vnet_address_space" {
