@@ -27,6 +27,8 @@ resource "azurerm_kubernetes_cluster" "this" {
     network_policy    = "azure"
     load_balancer_sku = "standard"
     outbound_type     = "loadBalancer"
+    service_cidr   = "172.20.0.0/16"
+    dns_service_ip = "172.20.0.10"
   }
 
   role_based_access_control_enabled = true
