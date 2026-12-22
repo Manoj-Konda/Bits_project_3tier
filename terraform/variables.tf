@@ -62,7 +62,7 @@ variable "node_vm_size" {
 variable "node_count" {
   description = "Initial AKS node count"
   type        = number
-  default     = 2
+  default     = 1
 }
 
 variable "node_min_count" {
