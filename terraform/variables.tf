@@ -56,7 +56,7 @@ variable "kubernetes_version" {
 variable "node_vm_size" {
   description = "Azure VM size for AKS nodes"
   type        = string
-  default     = "Standard_D2s_v5"
+  default     = "Standard_D2s_v4"
 }
 
 variable "node_count" {
@@ -86,7 +86,7 @@ variable "create_jump_server" {
 variable "jump_server_vm_size" {
   description = "Azure VM size for the jump server"
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard D4s v5"
 }
 
 variable "jump_server_admin_username" {
