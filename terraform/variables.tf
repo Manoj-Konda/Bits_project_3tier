@@ -80,7 +80,7 @@ variable "node_max_count" {
 variable "create_jump_server" {
   description = "Whether to create the Linux jump server"
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "jump_server_vm_size" {
